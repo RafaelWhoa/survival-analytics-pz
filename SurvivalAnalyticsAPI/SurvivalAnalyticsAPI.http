@@ -1,0 +1,6 @@
+@SurvivalAnalyticsAPI_HostAddress = http://localhost:5236
+
+GET {{SurvivalAnalyticsAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
